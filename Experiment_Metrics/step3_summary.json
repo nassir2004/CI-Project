@@ -1,0 +1,23 @@
+{
+    "selected_model": "Run 3",
+    "latent_dimension": 128,
+    "validation_samples": 1229,
+    "tsne_dimensions": 2,
+    "selected_traversal_dimensions": [
+        64,
+        15,
+        5
+    ],
+    "traversal_standard_deviations": [
+        3.0319252014160156,
+        2.904747247695923,
+        2.903837203979492
+    ],
+    "interpolation_classes": [
+        0,
+        1
+    ],
+    "interpolation_steps": 7,
+    "silhouette_latent": -0.050165124237537384,
+    "silhouette_tsne": -0.13235104084014893
+}

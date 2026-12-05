@@ -1,0 +1,8 @@
+{
+    "latent_dim": 32,
+    "epochs": 20,
+    "final_train_loss": 0.02228538050369153,
+    "final_val_loss": 0.023341849018903744,
+    "training_time": 28.415443658828735,
+    "peak_gpu_memory_mb": 162.669921875
+}

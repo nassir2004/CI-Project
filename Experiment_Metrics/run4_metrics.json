@@ -1,0 +1,10 @@
+{
+    "latent_dim": 64,
+    "denoising": true,
+    "noise_std": 0.1,
+    "epochs": 20,
+    "final_train_loss": 0.01775134136348917,
+    "final_val_loss": 0.018775248900055885,
+    "training_time": 27.257760286331177,
+    "peak_gpu_memory_mb": 691.83740234375
+}

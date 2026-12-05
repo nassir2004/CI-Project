@@ -1,0 +1,5 @@
+Run,Latent Dimension,Denoising,Noise Std,Epochs,VAL Reconstruction Error,Training Time (s),Peak GPU Memory (MB),Selected
+Run 1 - Baseline,64,False,,20,0.0186284969,28.6493,149.5195,False
+Run 2 - Latent 32,32,False,,20,0.023341849,28.4154,162.6699,False
+Run 3 - Latent 128,128,False,,20,0.0145499028,29.5791,191.6953,True
+Run 4 - Denoising AE,64,True,0.1,20,0.0187752489,27.2578,691.8374,False

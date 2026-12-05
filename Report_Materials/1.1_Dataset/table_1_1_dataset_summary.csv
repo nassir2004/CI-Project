@@ -1,0 +1,11 @@
+class_id,wnid,class_name,train,val,test,converted,rejected,rejection_reasons
+0,n01744401,rock python,963,108,50,1121,0,none
+1,n02091244,Ibizan hound,1170,130,50,1350,0,none
+2,n02091467,Norwegian elkhound,1170,130,50,1350,0,none
+3,n02492035,capuchin,1170,130,50,1350,0,none
+4,n02536864,coho,1170,130,50,1350,0,none
+5,n02669723,academic gown,1170,130,50,1350,0,none
+6,n03461385,grocery store,1170,130,50,1350,0,none
+7,n04429376,throne,878,98,50,1026,0,none
+8,n04493381,tub,1170,130,50,1350,0,none
+9,n07730033,cardoon,1012,113,50,1175,0,none
