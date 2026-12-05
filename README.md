@@ -36,3 +36,4 @@ Install the main dependencies using:
 - Matplotlib
 - Scikit-learn
 - Pillow
+# CI-Project
